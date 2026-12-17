@@ -21,3 +21,12 @@
 | webpack-dev-server | https://github.com/webpack/webpack-dev-server | http://npmjs.com/package/webpack-dev-server |
 | webpack | https://github.com/webpack/webpack | https://www.npmjs.com/package/webpack |
 | benchmark | https://github.com/webpack/benchmark | _none_ |
+| coffee-loader | https://github.com/webpack/coffee-loader | https://www.npmjs.com/package/coffee-loader |
+| diagnostics-webpack-plugin | https://github.com/webpack/diagnostics-webpack-plugin | https://www.npmjs.com/package/diagnostics-webpack-plugin |
+| less-loader | https://github.com/webpack/less-loader | https://www.npmjs.com/package/less-loader |
+| minimizer-webpack-plugin | https://github.com/webpack/minimizer-webpack-plugin | https://www.npmjs.com/package/minimizer-webpack-plugin |
+| postcss-loader | https://github.com/webpack/postcss-loader | https://www.npmjs.com/package/postcss-loader |
+| sass-loader | https://github.com/webpack/sass-loader | https://www.npmjs.com/package/sass-loader |
+| stylus-loader | https://github.com/webpack/stylus-loader | https://www.npmjs.com/package/stylus-loader |
+| thread-loader | https://github.com/webpack/thread-loader | https://www.npmjs.com/package/thread-loader |
+| webpack-bundle-analyzer | https://github.com/webpack/webpack-bundle-analyzer | https://www.npmjs.com/package/webpack-bundle-analyzer |
